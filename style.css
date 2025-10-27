@@ -81,19 +81,76 @@ header .active{
 /* features styling starts here */
 
 .feature{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border: 1px solid red; */
 
 }
 
 .row{
-    
+    width: 95vw;
+    height: inherit;
     display: flex;
+    align-items: center;
+    justify-content: space-between;
     
+}
+
+.col1{
+    display: flex;
+    /* justify-content: flex-end; */
+    align-items: end;
+    flex-direction: column;
+    position: relative;
+}
+
+.col1 img{
+    width: 170px;
+    z-index: 10;
 
 }
 
 .details{
-    font-weight: 400;
-    /* line-height: 4.44vw;
-    font-size: 2.78vw; */
-    color: rgb(29, 201, 155) !important;
+    width: 240px;
+    height: 300px;
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 20px;
+    position: absolute;
+    top: 70%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    
 }
+
+.details b{
+    color: #360778;
+    font-size: 15px
+}
+
+.details p{
+    font-size: 15px;
+    color: #1fc69d;
+
+}
+
+.details i{
+    display: block;
+    margin-bottom: 20px;
+    font-size: 40px;
+    color: #1fc69d;
+}
+
+
+
+ .details:hover{
+    background-color: #1fc69d;
+}
+    .details:hover b, .details:hover p, .details:hover i{
+        color: #fff;
+    }
