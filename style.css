@@ -1,0 +1,99 @@
+/* Universal styling starts here */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* universal stying ends here */
+
+/* ............................................................................ */
+
+
+/* header styling starts here */
+
+header{
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header img{
+    width: 200px;
+
+}
+
+header a{
+    text-decoration: none;
+    color: #000;
+}
+
+header .active{
+    color: #1fc69d;;
+}
+
+/* heeader styling ends here */
+
+/* ............................................................................ */
+
+/* Hero styling starts here */
+
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-image: url(./images/hero.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.col{
+    width: 95vw;
+    height: 70vh;
+
+
+}
+
+.col h1{
+    font-weight: 600;
+    font-size: 5vw;
+    color: #fff;
+}
+
+.col p{
+    width: 50vw;
+    font-size: 25px;
+    line-height: 2;
+    color: #360778;
+}
+
+.col img{
+    width: 30vw;
+}
+
+/* Hero styling ends here */
+
+/* ........................................................................................ */
+
+/* features styling starts here */
+
+.feature{
+
+}
+
+.row{
+    
+    display: flex;
+    
+
+}
+
+.details{
+    font-weight: 400;
+    /* line-height: 4.44vw;
+    font-size: 2.78vw; */
+    color: rgb(29, 201, 155) !important;
+}
